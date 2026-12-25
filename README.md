@@ -37,3 +37,7 @@ External multi-kernel verification scripts (`verify_all.sh`, `CheckAxioms.lean`,
 ## Scope & Physical Deployment Caveats
 
 The Lean theorems certify the official nominal UR5e DH model with idealized link capsules (`75/60/55/45 mm`); formal CAD mesh containment and self-collision between non-adjacent links are outside the theorem scope. Because Universal Robots documents possible centimeter-scale errors without factory calibration (and capsule radii do not enter `ur5eJacobian`), physical deployment on a specific unit requires re-synthesizing and re-verifying certificates using that unit's factory-calibrated DH parameters.
+
+## AI-Assisted Research & Verification Disclosure
+
+This work was conducted by **Anders Houlberg** (Research Lead, Ainders Math Lab, Copenhagen, Denmark) using Ainders Math Lab's AI-assisted mathematical research and formal-verification workflow, covering literature analysis, search-heuristic engineering, formalization, code synthesis, and independent multi-model adversarial review. Every mathematical claim and certificate in this repository is independently machine-checked by formal proof kernels and/or deterministic external verifiers, and the human author takes full responsibility for the release.
